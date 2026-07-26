@@ -1,20 +1,56 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# 🚀 Full-Stack Task Management Application
 
-# Run and deploy your AI Studio app
+A modern, full-stack enterprise Task Management application built with **React**, **Express**, **MongoDB**, **TypeScript**, and **Tailwind CSS**. Integrated with **Google Gemini AI** for smart task suggestions and analytics.
 
-This contains everything you need to run your app locally.
+---
 
-View your app in AI Studio: https://ai.studio/apps/81591ade-d1c6-4afa-9222-255ce7d084d2
+## 🌐 Live Demo & Repository
 
-## Run Locally
+* 🔗 **Live Web Application:** [https://task-management-k823.onrender.com](https://task-management-k823.onrender.com)
+* 📦 **GitHub Repository:** [https://github.com/addy-pandey2025/task-management](https://github.com/addy-pandey2025/task-management)
 
-**Prerequisites:**  Node.js
+---
 
+## ✨ Features
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+* **⚡ Real-time Task Board:** Interactive Kanban-style task board for seamlessly organizing, updating, and prioritizing workflow.
+* **🤖 AI Assistance:** Built-in Google Gemini AI integration to generate task recommendations and automate smart suggestions.
+* **🔐 User Authentication:** Secure authentication and authorization using JWT (JSON Web Tokens).
+* **📊 Analytics Dashboard:** Interactive charts and audit logs to track productivity and task completion rates.
+* **💬 Chat & Collaboration:** Team activity tracking and chat routing for seamless communication.
+* **🎨 Modern UI/UX:** Responsive, clean, and fast interface styled with Tailwind CSS and Motion animations.
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+* **Framework:** React 19 + Vite
+* **State Management:** Redux Toolkit
+* **Styling:** Tailwind CSS + Lucide Icons + Motion
+* **Language:** TypeScript
+
+### Backend
+* **Runtime:** Node.js
+* **Framework:** Express.js
+* **Database:** MongoDB Atlas (via Mongoose)
+* **AI Integration:** `@google/genai` (Gemini API)
+* **Bundler & Build Tool:** `esbuild` + `tsx`
+
+---
+
+## 🚀 Getting Started Locally
+
+Follow these steps to run the project on your local machine:
+
+### Prerequisites
+* **Node.js:** v18+ recommended
+* **npm** or **bun**
+* **MongoDB URI** (Local instance or MongoDB Atlas)
+
+### Installation
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/addy-pandey2025/task-management.git](https://github.com/addy-pandey2025/task-management.git)
+   cd task-management
